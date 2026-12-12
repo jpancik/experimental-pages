@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiki Search</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:1050px;margin:40px auto;padding:0 20px;background:#f6f4ed;color:#183e3d}
+button,input,a{font:inherit}button{padding:10px 16px;cursor:pointer}form{display:flex;gap:8px}input{padding:12px;flex:1;min-width:0}#samples{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}#samples button{padding:6px 10px}article{padding:16px;background:white;border:1px solid #ddd;border-radius:8px;margin:10px 0;overflow-wrap:anywhere}article a{font-size:1.15em}small{display:block;color:#526b69;margin-top:6px}table{border-collapse:collapse;width:100%;background:white}td,th{padding:10px;text-align:left;border-bottom:1px solid #ddd}td:first-child{overflow-wrap:anywhere;max-width:650px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:16px}#status{min-height:2em}.pass{color:#206944}.fail{color:#ad3025}details{margin:24px 0}
+</style>
+<p><a href="../index.html">← All experiments</a></p>
+<p>C + SFT epoch 2 · 40,000 Simple Wikipedia articles · <span id="precision"></span></p>
+<p>Search runs on your CPU, inside this browser. First search downloads the <span id="model-size">model</span>. No search requests are sent to an inference server.</p>
+<form id="search"><input id="q" aria-label="Search query" placeholder="Search these 40,000 articles" required><button id="go">Search</button></form>
+<div id="samples"></div>
+<p id="status" role="status">Ready. Model loads on your first search.</p>
+<p id="summary"></p><section id="results" aria-label="Search results"></section>
+<small>Only the indexed 40,000 articles can be returned. Model probabilities are not calibrated relevance confidence. Links open Wikipedia; article titles: Wikipedia contributors.</small>
+<details><summary>Validation tools</summary>
+<button id="start">Run browser parity test</button> <a id="download" hidden>Download report</a>
+<p id="validation"></p>
+<table><thead><tr><th>Query</th><th>Top 10</th><th>Logits</th><th>Warm inference</th></tr></thead><tbody id="cases"></tbody></table>
+<details><summary>Full parity report</summary><pre id="report"></pre></details>
+<details><summary>Last search details</summary><pre id="search-report"></pre></details>
+</details>
+<script type="module" src="./app.js"></script>

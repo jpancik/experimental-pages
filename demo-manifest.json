@@ -1,0 +1,73 @@
+{
+  "model": "C + SFT epoch 2",
+  "documents": 40000,
+  "precision": "INT8 weight storage / FP32 computation",
+  "runtime_version": "1.31.1",
+  "source": "learning-transformers/search_engine/runs/wasm-search-C-sft-40k-int8-v2",
+  "files": {
+    "wiki-search/worker.js": {
+      "bytes": 5810,
+      "sha256": "4e29ad024a5ad8964b4dac094d7af486af6c87481cf481e5a997fc9284c119e5"
+    },
+    "wiki-search/probe.json": {
+      "bytes": 331910,
+      "sha256": "3b104c39ff5a5ec99c0cae2edf05a819ccea8456627274f9c09a927603169133"
+    },
+    "wiki-search/model.onnx": {
+      "bytes": 53385302,
+      "sha256": "8dcc41de5d6c23b2167f25f7acad5d64aad57e8ca01503117ef8cf39e3be1112"
+    },
+    "wiki-search/index.html": {
+      "bytes": 2381,
+      "sha256": "5466b7b1981bc7914df1f7273488946a4c0e118fe19ae2dd6709bcfb95b2baec"
+    },
+    "wiki-search/reference.f32": {
+      "bytes": 2080000,
+      "sha256": "6ba71f9f4e3c59938171ca7a2fa347f64f8a6bac555689b38d8b630249d5f37e"
+    },
+    "wiki-search/articles.json": {
+      "bytes": 3698983,
+      "sha256": "20e99ce5903139a93f971b3dfe4acb1488fe892ad48145bd60a0796c4294b01b"
+    },
+    "wiki-search/app.js": {
+      "bytes": 3428,
+      "sha256": "10b7cdd0305b3f5b4a2c03af5506b735ac4547474a45033facf798768d0e1ab6"
+    },
+    "wiki-search/vendor/ort.wasm.min.mjs": {
+      "bytes": 53725,
+      "sha256": "c21d9c326d453a4a61398270c804d5979e118540597cb0c07f7b3d64e6098234"
+    },
+    "wiki-search/vendor/ort-wasm-simd-threaded.mjs": {
+      "bytes": 24738,
+      "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+    },
+    "wiki-search/vendor/ort-wasm-simd-threaded.wasm": {
+      "bytes": 14848852,
+      "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+    },
+    "wiki-search/vendor/tokenizer.mjs": {
+      "bytes": 556562,
+      "sha256": "8cb4d4ff679a99d449c463e5ea7393243e2fb901707ba1b8241e22ad1c45d570"
+    },
+    "wiki-search/vendor/README.md": {
+      "bytes": 5284,
+      "sha256": "3089f92ffb02d63365f05d870df5c6ac9bbaed096943b5b4fe55afd9b7a624f8"
+    },
+    "wiki-search/vendor/licenses/onnxruntime-ThirdPartyNotices.txt": {
+      "bytes": 338088,
+      "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3"
+    },
+    "wiki-search/vendor/licenses/tiktoken-LICENSE.txt": {
+      "bytes": 1078,
+      "sha256": "418cb499b436128d653d79941333a5437b7be2ea9213dcc2f04d15d5d2c51d86"
+    },
+    "wiki-search/vendor/licenses/onnxruntime-LICENSE.txt": {
+      "bytes": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+    },
+    "wiki-search/vendor/licenses/base64-js-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "5b37224c080cdcc97c871ada971c224e9926370fe74f11b539aa1cf9f3b1aca1"
+    }
+  }
+}
